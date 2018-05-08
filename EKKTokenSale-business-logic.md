@@ -2,18 +2,9 @@ Welcome to the EKKTokenSale wiki!
 
 The EKK Token Offering is broken down into two segments: Token Sale and Token Distribution. One
 billion (1,000,000,000) EKK Tokens will be offered across these two segments, as detailed below.
-1. 400,000,000 EKK Tokens (40% of the total amount of EEK Tokens offered) will be distributed
-during the Token Sale segment. The Token Sale segment will have two periods with varied
-duration, a fixed exchange rate, and a varied bonus to allow early supporters to take part.
-Period 1 will be 14 days to allocate sufficient time for our supporters.
-2. 600,000,000 EKK Tokens (60% of the total amount of EEK Tokens offered) will be distributed
-during the Token Distribution segment. The Token Distribution segment will start after the
-Token Sale segment is successfully completed. The allocated tokens for the segment will be split
-evenly into 600 consecutive 23-hour periods of 1,000,000 EKK tokens each. At the end of each
-23-hour period within the Token Distribution segment, the respective number of EKK Tokens
-set forth will be distributed pro-rata amongst all authorized purchasers, based on the total ETH
-contributed during those periods. This is to allow a wide and fair distribution so that more
-people can participate and have more time to gather information and access the project merits. 
+1. 400,000,000 EKK Tokens (40% of the total amount of EEK Tokens offered) will be distributed during the Token Sale segment. The Token Sale segment will have one period, a fixed exchange rate, and a varied bonus to allow early supporters to take part. Period 1 will be 14 days to allocate sufficient time for our supporters.
+
+2. 600,000,000 EKK Tokens (60% of the total amount of EEK Tokens offered) will be distributed during the Token Distribution segment. The Token Distribution segment will start after the Token Sale segment is successfully completed. The allocated tokens for the segment will be split evenly into 600 consecutive 23-hour periods of 1,000,000 EKK tokens each. At the end of each 23-hour period, the respective number of EKK Tokens set forth will be distributed pro-rata amongst all authorized purchasers, based on the total ETH contributed during those periods. This is to allow a wide and fair distribution so that more people can participate and have more time to gather information and access the project merits. 
 
 ## Token Sale
 **Start date:** Date will be advised<br>
